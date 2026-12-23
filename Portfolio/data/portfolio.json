@@ -1,0 +1,29 @@
+{
+"lastUpdated":"23 December 2026",
+"name":"Abdul Sadhika Sultana","initials":"AS","role":"AI Engineer",
+"value":"Computer Science student (B.Tech, 2027) building skills in AI, machine learning and generative AI, with Python and prompt engineering internship experience.",
+"available":"Open to opportunities","photo":"assets/photo.jpg","resume":"assets/resume.pdf",
+"email":"sadhikasultana13@gmail.com","github":"https://github.com/sadhika-07",
+"linkedin":"https://www.linkedin.com/in/abdul-sadhika-sultana-5a76042a1","formspree":"",
+"highlights":["Python, Java and SQL","AI medical chatbot project","Two internships","B.Tech CSE, 2027"],
+"about":["I am a Computer Science and Engineering student at Dhanekula Institute of Engineering & Technology, Vijayawada.","I have completed internships in Python development and in Prompt Engineering & ChatGPT.","I am looking for an opportunity in Artificial Intelligence where I can apply AI, machine learning and generative AI skills, contribute to innovative projects and grow as an AI professional."],
+"skills":{"Programming":["Python","C","Java"],"Web":["HTML","CSS","JavaScript"],"Databases":["SQL","MySQL"],"Generative AI":["Prompt Engineering","ChatGPT"],"Tools":["Streamlit","PyCharm","MS Word"]},
+"projects":[
+{"title":"AI-Powered Medical Diagnosis Chatbot","domain":"AI","solution":"A chatbot project applying AI to medical diagnosis.","problem":"","features":[],"stack":[],"evaluation":"","contribution":"","limitations":"","screenshot":"","demo":"","repo":""},
+{"title":"TECHPARK","domain":"","solution":"A mini project for the safety management of car and bike parking.","problem":"","features":[],"stack":[],"evaluation":"","contribution":"","limitations":"","screenshot":"","demo":"","repo":""}
+],
+"capstone":{},
+"journey":[
+{"title":"Calibo AI Academy: Six-Month AI Program","type":"Training","text":""},
+{"title":"Python Development Intern, CodTech IT Solutions","type":"Internship","text":"Worked on practical Python projects, strengthening fundamentals, debugging and software development."},
+{"title":"Prompt Engineering & ChatGPT Intern, ExcelR","type":"Short-term internship","text":"Practised designing effective prompts, working with LLMs and applying generative AI tools."}
+],
+"education":[
+{"title":"B.Tech, Computer Science and Engineering","text":"Dhanekula Institute of Engineering & Technology, Vijayawada. Graduating 2027. CGPA 7.78"},
+{"title":"Intermediate","text":"Narayana Jr. College, Vuyyuru. 2023. 85.8%"},
+{"title":"SSC","text":"Flora English Medium School, Vuyyuru. 2021. 100%"}
+],
+"certifications":["AI for Beginners, HP LIFE","GenAI Powered Data Analytics Job Simulation, Tata","Prompt Engineering & ChatGPT, ExcelR","Introduction to Retrieval-Augmented Generation, IBM","Google Launchpad Generative AI, Google Cloud","Oracle Cloud Infrastructure, Oracle","Cyber Job Simulation, Data Analytics and Technology, Deloitte","HCF, HCDA and HBF, Hedera","Blockchain and Human Computer Interaction, NPTEL","PHP & MySQL, C++ and C, IIT Bombay Spoken Tutorial","MongoDB Basics for Students, MongoDB","Foundation and other certificates, Infosys"],
+"achievements":["Adobe Hackathon (team participation)","AI Quiz by Campus Crew on Unstop (participation)","Internship Common Aptitude Test, ICAT (participation)","Pragati: Path to Future, Infosys Springboard (participation)","Community service mini project (group)"],
+"blog":[]
+}
